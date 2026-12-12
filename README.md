@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3606-coupon-code-validator](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3606-coupon-code-validator) |
 | [3634-minimum-removals-to-balance-array](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3634-minimum-removals-to-balance-array) |
 | [3637-trionic-array-i](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3637-trionic-array-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2877-shortest-string-that-contains-three-strings](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/2877-shortest-string-that-contains-three-strings) |
 | [3074-apple-redistribution-into-boxes](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3074-apple-redistribution-into-boxes) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3075-maximize-happiness-of-selected-children) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
@@ -495,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2206-detonate-the-maximum-bombs](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/2206-detonate-the-maximum-bombs) |
 | [3047-find-the-largest-area-of-square-inside-two-rectangles](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3047-find-the-largest-area-of-square-inside-two-rectangles) |
 | [3433-count-mentions-per-user](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3433-count-mentions-per-user) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3783-mirror-distance-of-an-integer) |
 ## Recursion
 |  |
@@ -622,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3531-count-covered-buildings](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3531-count-covered-buildings) |
 | [3606-coupon-code-validator](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3606-coupon-code-validator) |
 | [3634-minimum-removals-to-balance-array](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3634-minimum-removals-to-balance-array) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Muskan-Seth03/leetcode_practice_questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph
 |  |
 | ------- |
